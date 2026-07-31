@@ -1,0 +1,6 @@
+{
+  "name": "NESP Jazan",
+  "description": "Nursing Executive Services Portal (NESP) - Jazan Specialty Hospital",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
